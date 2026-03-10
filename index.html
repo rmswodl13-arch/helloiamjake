@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>함께 성장하는 교사 포트폴리오</title>
+    <style>
+        :root {
+            --mint: #7fbfa1;
+            --soft-mint: #e8f3ee;
+            --beige: #f5f5dc;
+            --deep-gray: #444;
+            --accent: #5a9b7f;
+            --correct-gold: #f9d423;
+            --wrong-red: #ff7675;
+        }
+
+        body {
+            font-family: 'Pretendard', -apple-system, sans-serif;
+            margin: 0; padding: 0;
+            background-color: #fafafa;
+            color: var(--deep-gray);
+            line-height: 1.6;
+        }
+
+        /* 1. 헤더 영역 */
+        header {
+            background: linear-gradient(135deg, var(--mint), var(--accent));
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .header-content h1 { margin: 0; font-size: 2.5rem; letter-spacing: -1px; }
+        .header-content p { font-size: 1.2rem; opacity: 0.9; margin-top: 10px; }
+
+        .profile-img-container {
+            width: 180px; height: 180px;
+            margin: 0 auto 20px auto;
+            border-radius: 50%;
+            border: 6px solid white;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            overflow: hidden;
+            background-color: #f1f1f1;
+        }
+
+        .profile-img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* 2. 프로필 카드 */
+        .container { max-width: 1000px; margin: -40px auto 40px; padding: 0 20px; }
+        
+        .profile-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .hashtags { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 15px; }
+        .tag {
+            background: var(--soft-mint);
+            color: var(--accent);
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        /* 섹션 공통 */
+        section { padding: 60px 0; border-bottom: 1px solid #eee; }
+        h3 { font-size: 1.8rem; color: var(--accent); margin-bottom: 30px; text-align: center; }
+
+        /* 그리드 레이아웃 */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .card { background: white; padding: 25px; border-radius: 15px; border: 1px solid var(--soft-mint); }
+        .card h4 { margin-top: 0; color: var(--mint); }
+
+        /* 3. 진진가 퀴즈 스타일 */
+        .quiz-card {
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            border: 2px solid var(--soft-mint);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+            position: relative;
+        }
+        .quiz-card:hover { transform: translateY(-5px); border-color: var(--accent); background-color: var(--soft-mint); }
+        .quiz-num {
+            display: inline-block;
+            width: 35px; height: 35px;
+            background: var(--accent);
+            color: white;
+            border-radius: 50%;
+            line-height: 35px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        .quiz-card.correct { background-color: #fff9db; border-color: var(--correct-gold); }
+        .quiz-card.wrong { background-color: #ffeaea; border-color: var(--wrong-red); opacity: 0.8; }
+        
+        #quizResult { text-align: center; margin-top: 25px; font-weight: bold; font-size: 1.1rem; height: 30px; }
+
+        /* 4. 포트폴리오 섹션 */
+        .portfolio-list { list-style: none; padding: 0; }
+        .portfolio-item {
+            background: var(--beige);
+            padding: 15px; border-radius: 10px;
+            margin-bottom: 10px; display: flex;
+            justify-content: space-between; align-items: center;
+        }
+
+        /* 5. 방명록/상담창 */
+        .contact-box {
+            background: white; padding: 40px;
+            border-radius: 20px; text-align: center;
+            border: 2px dashed var(--mint);
+        }
+
+        .contact-btn {
+            background: var(--accent); color: white;
+            padding: 15px 40px; border: none;
+            border-radius: 50px; font-size: 1.1rem;
+            cursor: pointer; transition: 0.3s;
+        }
+
+        .contact-btn:hover { background: var(--mint); transform: scale(1.05); }
+
+        footer { text-align: center; padding: 40px; color: #999; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="profile-img-container">
+        <img src="6-1 프로필.jpg" alt="선생님과 아이들" class="profile-img">
+    </div>
+    <div class="header-content">
+        <h1>"스스로 빛나는 아이들, 함께 성장하는 우리 반"</h1>
+        <p>어제보다 오늘 더 성장하는 6학년 1반 교실</p>
+    </div>
+</header>
+
+<div class="container">
+    <div class="profile-card">
+        <h2>꿈을 가르치는 교사, Jake입니다.</h2>
+        <div class="hashtags">
+            <span class="tag">#SW 교육</span>
+            <span class="tag">#미디어 리터러시</span>
+            <span class="tag">#6학년 전문가</span>
+            <span class="tag">#늘봄학교</span>
+        </div>
+    </div>
+
+    <section>
+        <h3>My Teaching Story</h3>
+        <div class="grid">
+            <div class="card">
+                <h4>🏫 교육 철학</h4>
+                <p>아이들이 자신의 삶을 스스로 디자인할 수 있는 힘을 기르는 교육을 지향합니다.</p>
+            </div>
+            <div class="card">
+                <h4>👩‍🏫 교사 전문성</h4>
+                <p>2026 개정 교육과정 연구 및 미디어 리터러시 교육안 개발에 참여하고 있습니다.</p>
+            </div>
+            <div class="card">
+                <h4>🌿 Human Touch</h4>
+                <p>두 아들을 키우며 배우는 인내와 사랑을 교실에서도 실천하고자 노력합니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h3>🔍 선생님을 맞춰봐! 진진가 퀴즈</h3>
+        <p style="text-align: center; color: #666; margin-bottom: 30px;">다음 중 **거짓**인 문장 하나는 무엇일까요?</p>
+        <div class="grid">
+            <div class="quiz-card" onclick="checkAnswer(false, this)">
+                <div class="quiz-num">1</div>
+                <p>선생님은 사실 집에서 두 아들을 키우는 엄마이기도 해요!</p>
+            </div>
+            <div class="quiz-card" onclick="checkAnswer(false, this)">
+                <div class="quiz-num">2</div>
+                <p>선생님은 직접 코딩해서 웹 애플리케이션을 만든 적이 있어요.</p>
+            </div>
+            <div class="quiz-card" onclick="checkAnswer(true, this)">
+                <div class="quiz-num">3</div>
+                <p>선생님은 학창 시절에 전국 마라톤 대회에서 1등을 했어요.</p>
+            </div>
+            <div class="quiz-card" onclick="checkAnswer(false, this)">
+                <div class="quiz-num">4</div>
+                <p>선생님은 광주 지역 미디어 교육 교재 개발에 참여했어요.</p>
+            </div>
+        </div>
+        <div id="quizResult"></div>
+    </section>
+
+    <section>
+        <h3>Edu-Portfolio</h3>
+        <div class="portfolio-list">
+            <div class="portfolio-item">
+                <div><strong>📱 학생용 기분 기록 웹 앱</strong></div>
+                <span style="color: var(--accent);">Entry/GAS 기반</span>
+            </div>
+            <div class="portfolio-item">
+                <div><strong>🎥 미디어 리터러시 교재 개발</strong></div>
+                <span style="color: var(--accent);">14차시 교리큘럼</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h3>Communication</h3>
+        <div class="contact-box">
+            <h4>"소통의 문은 언제나 열려 있습니다."</h4>
+            <button class="contact-btn" onclick="openContact()">메시지 보내기</button>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p>© 2026 Teacher Portfolio. All Rights Reserved.</p>
+</footer>
+
+<script>
+    // 퀴즈 정답 확인 함수
+    function checkAnswer(isFalse, element) {
+        const resultDiv = document.getElementById('quizResult');
+        const cards = document.querySelectorAll('.quiz-card');
+        
+        cards.forEach(card => card.classList.remove('correct', 'wrong'));
+
+        if (isFalse) {
+            element.classList.add('correct');
+            resultDiv.innerText = "🎉 정답입니다! 이 문장은 선생님에 대한 거짓말이에요.";
+            resultDiv.style.color = "#d35400";
+        } else {
+            element.classList.add('wrong');
+            resultDiv.innerText = "💡 이건 진실이에요! 다른 문장을 골라보세요.";
+            resultDiv.style.color = "#c0392b";
+        }
+    }
+
+    function openContact() {
+        const message = prompt("메시지를 입력해주세요:");
+        if (message) alert("소중한 의견 감사합니다!");
+    }
+</script>
+
+</body>
+</html>
